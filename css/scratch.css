@@ -127,3 +127,15 @@ footer {
 ol li, ul ul li {
   margin-bottom: 0.4rem;
 }
+
+.intro-box {
+  background: #1f242b;
+  padding: 1rem 1.5rem 1.5rem;
+  border-left: 6px solid #f2b705;
+}
+
+.training-box {
+  margin-top: 2rem;
+  padding: 0.5rem 1.5rem 1.5rem;
+  border: 2px solid #1f242b;
+}
