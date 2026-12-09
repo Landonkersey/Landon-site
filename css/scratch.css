@@ -104,3 +104,26 @@ footer {
 .resume ul {
   padding-left: 1.2rem;
 }
+
+.jump {
+  text-align: center;
+  padding: 1rem;
+  background: #1f242b;
+}
+
+.jump a {
+  margin: 0 0.6rem;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 1.5rem auto;
+  border-bottom: 6px solid #f2b705;
+}
+
+ol li, ul ul li {
+  margin-bottom: 0.4rem;
+}

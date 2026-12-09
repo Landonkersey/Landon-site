@@ -8,30 +8,62 @@
 </head>
 <body>
 
-  <header>
+  <header id="top">
     <h1>Landon Kersey</h1>
     <p>BYU student, personal trainer, and gym nerd.</p>
   </header>
+
+  <nav class="jump">
+    Jump to:
+    <a href="#training">How I train</a>
+    <a href="#video">Video</a>
+    <a href="#chart">Chart</a>
+    <a href="#links">Links</a>
+  </nav>
 
   <main>
     <h2>Hi, I'm Landon</h2>
     <p>I study Exercise and Wellness at BYU. I'm a personal trainer at EOS Fitness. In January, I'll be an intern with the BYU football strength and conditioning coach.</p>
     <p>I'm married, and I love the gym. I try to get a little stronger every day.</p>
 
-    <h2>A video I like</h2>
+    <img class="profile-photo" src="images/IMG_7257.jpeg" alt="Landon flexing his arm in a gym mirror">
+
+    <h2 id="training">How I train clients</h2>
+    <ol>
+      <li>Build the plan
+        <ul>
+          <li>Start with each client's physical goals</li>
+          <li>Fit the workouts to their needs</li>
+        </ul>
+      </li>
+      <li>Coach the work
+        <ul>
+          <li>Good form</li>
+          <li>Good habits</li>
+          <li>Consistency</li>
+        </ul>
+      </li>
+      <li>Help it stick
+        <ul>
+          <li>Use my behavior change training</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2 id="video">A video I like</h2>
     <p>This one is from Jeff Nippard. He and his brother go through a 100 day fat loss plan together.</p>
     <div class="video-box">
       <iframe src="https://www.youtube.com/embed/TBrlPpviaqY" title="How Ripped Can I Get My Brother In 100 Days? by Jeff Nippard" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
-    <h2>A chart about lifting</h2>
+    <h2 id="chart">A chart about lifting</h2>
     <p>This chart shows whether a powerlifter's bodyweight changes how much they can lift. You can use the filters to explore it. It was made by Hafeez Sanusi on Tableau Public.</p>
     <div class="chart-box">
       <iframe src="https://public.tableau.com/views/DoesBodyweightInfluencePowerliftersCapabilities/DoesBodyweightInfluencePowerliftersCapabilities?:showVizHome=no&amp;:embed=true" title="Does Bodyweight Influence Powerlifters' Capabilities, a Tableau Public chart by Hafeez Sanusi"></iframe>
     </div>
     <p><a href="https://public.tableau.com/views/DoesBodyweightInfluencePowerliftersCapabilities/DoesBodyweightInfluencePowerliftersCapabilities">Open the chart on Tableau Public</a></p>
 
-    <h2>Check these out</h2>
+    <h2 id="links">Check these out</h2>
     <ul class="links">
       <li><a href="index.html">My full website</a></li>
       <li><a href="resume.html">My resume</a></li>
@@ -40,6 +72,7 @@
   </main>
 
   <footer>
+    <p><a href="#top">Back to top</a></p>
     <p>Made by Landon in Provo, Utah.</p>
   </footer>
 
